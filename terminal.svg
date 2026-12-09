@@ -1,0 +1,47 @@
+<svg viewBox="0 0 640 230" width="640" height="230" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="638" height="228" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+
+  
+  <line x1="1" y1="32" x2="639" y2="32" stroke="#21262d" stroke-width="1" />
+  <text x="16" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8b949e">kitty — f1ammetta@archlinux</text>
+  <text x="624" y="21" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#7ee787">[SYS: NOMINAL]</text>
+
+  
+  <text x="20" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">
+    <tspan fill="#7ee787">❯ </tspan>
+    <tspan fill="#79c0ff">cat </tspan>
+    <tspan fill="#c9d1d9">~/.profile</tspan>
+  </text>
+
+  
+  <text x="20" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">
+    <tspan fill="#d2a8ff">field</tspan>
+    <tspan x="145" fill="#c9d1d9">Mechatronics Engineering · Space Systems</tspan>
+  </text>
+
+  <text x="20" y="113" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">
+    <tspan fill="#d2a8ff">origin</tspan>
+    <tspan x="145" fill="#c9d1d9">Colombia 🇨🇴 ➔ Italy 🇮🇹</tspan>
+  </text>
+
+  <text x="20" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">
+    <tspan fill="#d2a8ff">primary</tspan>
+    <tspan x="145" fill="#c9d1d9">Go · Rust · C</tspan>
+  </text>
+
+  <text x="20" y="163" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">
+    <tspan fill="#d2a8ff">secondary</tspan>
+    <tspan x="145" fill="#c9d1d9">Python</tspan>
+  </text>
+
+  <text x="20" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">
+    <tspan fill="#d2a8ff">workspace</tspan>
+    <tspan x="145" fill="#c9d1d9">Arch Linux · Neovim</tspan>
+  </text>
+
+  
+  <text x="20" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#7ee787">❯</text>
+  <rect x="36" y="201" width="8" height="15" fill="#c9d1d9">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
+  </rect>
+</svg>
